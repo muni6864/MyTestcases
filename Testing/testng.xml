@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- We set parallel="tests" so both browsers can run at the same time to save you time -->
+<suite name="Cross Browser Amazon Suite" parallel="tests" thread-count="2">
+    
+    <!-- Test Run 1: Chrome -->
+    <test name="Amazon Tests on Chrome">
+        <parameter name="browser" value="Chrome" />
+        <classes>
+            <class name="TestCases.Practies2" />
+        </classes>
+    </test>
+    
+    <!-- Test Run 2: Edge -->
+    <test name="Amazon Tests on Edge">
+        <parameter name="browser" value="Edge">
+            <parameter name="browser" value="Edge" />
+        </parameter>
+        <classes>
+            <class name="TestCases.Practies2" />
+        </classes>
+    </test>
+    
+</suite>

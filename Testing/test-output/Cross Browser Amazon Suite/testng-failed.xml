@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Cross Browser Amazon Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="Amazon Tests on Chrome(failed)">
+    <parameter name="browser" value="Chrome"/>
+    <classes>
+      <class name="TestCases.Amazontestcase">
+        <methods>
+          <include name="Amazontest"/>
+          <include name="teardown"/>
+          <include name="setUp"/>
+          <include name="tearup"/>
+        </methods>
+      </class> <!-- TestCases.Amazontestcase -->
+    </classes>
+  </test> <!-- Amazon Tests on Chrome(failed) -->
+</suite> <!-- Failed suite [Cross Browser Amazon Suite] -->

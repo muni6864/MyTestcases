@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-27T13:00:10 IST" name="Default suite" finished-at="2026-08-27T13:00:14 IST" duration-ms="3556">
+    <groups>
+    </groups>
+    <test started-at="2026-08-27T13:00:10 IST" name="Default test" finished-at="2026-08-27T13:00:14 IST" duration-ms="3556">
+      <class name="testcases.Products">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.Products@7dc19a70]" started-at="2026-08-27T13:00:10 IST" name="setup" finished-at="2026-08-27T13:00:10 IST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetAllProducts()[pri:1, instance:testcases.Products@7dc19a70]" started-at="2026-08-27T13:00:10 IST" name="testGetAllProducts" finished-at="2026-08-27T13:00:12 IST" duration-ms="2025" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllProducts -->
+        <test-method signature="testGetSingleProduct()[pri:2, instance:testcases.Products@7dc19a70]" started-at="2026-08-27T13:00:12 IST" name="testGetSingleProduct" finished-at="2026-08-27T13:00:13 IST" duration-ms="407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleProduct -->
+        <test-method signature="testGET_PRODUCTS_WITH_LIMIT()[pri:3, instance:testcases.Products@7dc19a70]" started-at="2026-08-27T13:00:13 IST" name="testGET_PRODUCTS_WITH_LIMIT" finished-at="2026-08-27T13:00:14 IST" duration-ms="725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGET_PRODUCTS_WITH_LIMIT -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.Products@7dc19a70]" started-at="2026-08-27T13:00:14 IST" name="teardown" finished-at="2026-08-27T13:00:14 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.Products -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
